@@ -1,0 +1,553 @@
+<!DOCTYPE YACodeBlocks SYSTEM "support/save_format.dtd">
+<YACodeBlocks ya-version="75" lang-version="17">
+<Pages><Page page-name=" " page-color="237 245 211" page-width="1920" page-height="1600" page-drawer="My Definitions" >
+<PageBlocks>
+<Block id="2482" genus-name="close-screen-with-value" >
+<Location><X>48</X><Y>427</Y></Location>
+<Label>close screen with value</Label>
+<BeforeBlockId>2577</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="result" position-type="single" con-block-id="2504" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2504" genus-name="TinyDB-GetValue" >
+<Location><X>266</X><Y>430</Y></Location>
+<Label>TinyDB.GetValue</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2482" ></BlockConnector></Plug>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2506" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2506" genus-name="text" >
+<Location><X>436</X><Y>430</Y></Location>
+<Label>2</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2504" ></BlockConnector></Plug>
+</Block>
+<Block id="2467" genus-name="Button-Click" >
+<Location><X>20</X><Y>635</Y></Location>
+<Label>ButtonWriteLocation4.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="2515" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2515" genus-name="TinyDB-StoreValue" >
+<Location><X>48</X><Y>668</Y></Location>
+<Label>TinyDB.StoreValue</Label>
+<BeforeBlockId>2467</BeforeBlockId>
+<Sockets num-sockets="2" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2517" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="valueToStore" position-type="single" con-block-id="2519" ></BlockConnector>
+</Sockets>
+</Block>
+<BlockStub><StubParentName>LabelCurrentLocationData.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="2519" genus-name="componentGetter" >
+<Location><X>274</X><Y>699</Y></Location>
+<Label>LabelCurrentLocationData.Text</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2515" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+<Block id="2517" genus-name="text" >
+<Location><X>274</X><Y>671</Y></Location>
+<Label>4</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2515" ></BlockConnector></Plug>
+</Block>
+<Block id="3277" genus-name="Button-Click" >
+<Location><X>20</X><Y>1465</Y></Location>
+<Label>ButtonSendText.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="3291" ></BlockConnector>
+</Sockets>
+</Block>
+<BlockStub><StubParentName>Texting.PhoneNumber</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="3291" genus-name="componentSetter" >
+<Location><X>48</X><Y>1498</Y></Location>
+<Label>Texting.PhoneNumber</Label>
+<BeforeBlockId>3277</BeforeBlockId>
+<AfterBlockId>3281</AfterBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="to" position-type="single" con-block-id="3293" ></BlockConnector>
+</Sockets>
+</Block>
+</BlockStub>
+<BlockStub><StubParentName>Texting.Message</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="3281" genus-name="componentSetter" >
+<Location><X>48</X><Y>1536</Y></Location>
+<Label>Texting.Message</Label>
+<BeforeBlockId>3291</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="to" position-type="single" con-block-id="3285" ></BlockConnector>
+</Sockets>
+</Block>
+</BlockStub>
+<Block id="3285" genus-name="string-append" >
+<Location><X>206</X><Y>1539</Y></Location>
+<Label>join</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="3281" ></BlockConnector></Plug>
+<Sockets num-sockets="2" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="" position-type="bottom" con-block-id="3283" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="" position-type="bottom" con-block-id="3289" ></BlockConnector>
+</Sockets>
+</Block>
+<BlockStub><StubParentName>LocationSensor.CurrentAddress</StubParentName><StubParentGenus>read-only-property</StubParentGenus><Block id="3289" genus-name="componentGetter" >
+<Location><X>436</X><Y>1546</Y></Location>
+<Label>LocationSensor.CurrentAddress</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="3285" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+<Block id="3283" genus-name="text" >
+<Location><X>216</X><Y>1546</Y></Location>
+<Label>Hi! I'm currently at </Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="3285" ></BlockConnector></Plug>
+</Block>
+<BlockStub><StubParentName>TextBoxPhoneNumber.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="3293" genus-name="componentGetter" >
+<Location><X>234</X><Y>1501</Y></Location>
+<Label>TextBoxPhoneNumber.Text</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="3291" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+<Block id="3280" genus-name="Button-Click" >
+<Location><X>20</X><Y>984</Y></Location>
+<Label>ButtonLoadLocation5.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="3286" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="3286" genus-name="close-screen-with-value" >
+<Location><X>48</X><Y>1017</Y></Location>
+<Label>close screen with value</Label>
+<BeforeBlockId>3280</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="result" position-type="single" con-block-id="2522" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2522" genus-name="TinyDB-GetValue" >
+<Location><X>266</X><Y>1020</Y></Location>
+<Label>TinyDB.GetValue</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="3286" ></BlockConnector></Plug>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2524" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2524" genus-name="text" >
+<Location><X>436</X><Y>1020</Y></Location>
+<Label>5</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2522" ></BlockConnector></Plug>
+</Block>
+<BlockStub><StubParentName>TextBoxNearestX.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="2896" genus-name="componentGetter" >
+<Location><X>1102</X><Y>189</Y></Location>
+<Label>TextBoxNearestX.Text</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2894" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+<Block id="2894" genus-name="close-screen-with-value" >
+<Location><X>884</X><Y>186</Y></Location>
+<Label>close screen with value</Label>
+<BeforeBlockId>2890</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="result" position-type="single" con-block-id="2896" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2890" genus-name="Button-Click" >
+<Location><X>856</X><Y>153</Y></Location>
+<Label>ButtonFind.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="2894" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2435" genus-name="LocationSensor-LocationChanged" >
+<Location><X>20</X><Y>1092</Y></Location>
+<Label>LocationSensor.LocationChanged</Label>
+<Sockets num-sockets="4" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="latitude" position-type="single" con-block-id="2439" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="longitude" position-type="single" con-block-id="2441" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="altitude" position-type="single" con-block-id="2443" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="2451" ></BlockConnector>
+</Sockets>
+</Block>
+<BlockStub><StubParentName>LabelCurrentLocationData.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="2451" genus-name="componentSetter" >
+<Location><X>81</X><Y>1184</Y></Location>
+<Label>LabelCurrentLocationData.Text</Label>
+<BeforeBlockId>2435</BeforeBlockId>
+<AfterBlockId>2529</AfterBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="to" position-type="single" con-block-id="2453" ></BlockConnector>
+</Sockets>
+</Block>
+</BlockStub>
+<BlockStub><StubParentName>LabelLocation1Data.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="2529" genus-name="componentSetter" >
+<Location><X>81</X><Y>1222</Y></Location>
+<Label>LabelLocation1Data.Text</Label>
+<BeforeBlockId>2451</BeforeBlockId>
+<AfterBlockId>2539</AfterBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="to" position-type="single" con-block-id="2531" ></BlockConnector>
+</Sockets>
+</Block>
+</BlockStub>
+<BlockStub><StubParentName>LabelLocation2Data.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="2539" genus-name="componentSetter" >
+<Location><X>81</X><Y>1264</Y></Location>
+<Label>LabelLocation2Data.Text</Label>
+<BeforeBlockId>2529</BeforeBlockId>
+<AfterBlockId>2541</AfterBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="to" position-type="single" con-block-id="2551" ></BlockConnector>
+</Sockets>
+</Block>
+</BlockStub>
+<BlockStub><StubParentName>LabelLocation3Data.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="2541" genus-name="componentSetter" >
+<Location><X>81</X><Y>1306</Y></Location>
+<Label>LabelLocation3Data.Text</Label>
+<BeforeBlockId>2539</BeforeBlockId>
+<AfterBlockId>2543</AfterBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="to" position-type="single" con-block-id="2557" ></BlockConnector>
+</Sockets>
+</Block>
+</BlockStub>
+<BlockStub><StubParentName>LabelLocation4Data.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="2543" genus-name="componentSetter" >
+<Location><X>81</X><Y>1348</Y></Location>
+<Label>LabelLocation4Data.Text</Label>
+<BeforeBlockId>2541</BeforeBlockId>
+<AfterBlockId>2547</AfterBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="to" position-type="single" con-block-id="2563" ></BlockConnector>
+</Sockets>
+</Block>
+</BlockStub>
+<BlockStub><StubParentName>LabelLocation5Data.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="2547" genus-name="componentSetter" >
+<Location><X>81</X><Y>1390</Y></Location>
+<Label>LabelLocation5Data.Text</Label>
+<BeforeBlockId>2543</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="to" position-type="single" con-block-id="2569" ></BlockConnector>
+</Sockets>
+</Block>
+</BlockStub>
+<Block id="2569" genus-name="TinyDB-GetValue" >
+<Location><X>283</X><Y>1393</Y></Location>
+<Label>TinyDB.GetValue</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2547" ></BlockConnector></Plug>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2571" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2571" genus-name="text" >
+<Location><X>453</X><Y>1393</Y></Location>
+<Label>5</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2569" ></BlockConnector></Plug>
+</Block>
+<Block id="2563" genus-name="TinyDB-GetValue" >
+<Location><X>283</X><Y>1351</Y></Location>
+<Label>TinyDB.GetValue</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2543" ></BlockConnector></Plug>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2565" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2565" genus-name="text" >
+<Location><X>453</X><Y>1351</Y></Location>
+<Label>4</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2563" ></BlockConnector></Plug>
+</Block>
+<Block id="2557" genus-name="TinyDB-GetValue" >
+<Location><X>283</X><Y>1309</Y></Location>
+<Label>TinyDB.GetValue</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2541" ></BlockConnector></Plug>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2559" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2559" genus-name="text" >
+<Location><X>453</X><Y>1309</Y></Location>
+<Label>3</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2557" ></BlockConnector></Plug>
+</Block>
+<Block id="2551" genus-name="TinyDB-GetValue" >
+<Location><X>283</X><Y>1267</Y></Location>
+<Label>TinyDB.GetValue</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2539" ></BlockConnector></Plug>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2553" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2553" genus-name="text" >
+<Location><X>453</X><Y>1267</Y></Location>
+<Label>2</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2551" ></BlockConnector></Plug>
+</Block>
+<Block id="2531" genus-name="TinyDB-GetValue" >
+<Location><X>283</X><Y>1225</Y></Location>
+<Label>TinyDB.GetValue</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2529" ></BlockConnector></Plug>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2537" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2537" genus-name="text" >
+<Location><X>453</X><Y>1225</Y></Location>
+<Label>1</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2531" ></BlockConnector></Plug>
+</Block>
+<Block id="2443" genus-name="argument" >
+<Location><X>320</X><Y>1151</Y></Location>
+<Label>altitude</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2435" ></BlockConnector></Plug>
+</Block>
+<Block id="2441" genus-name="argument" >
+<Location><X>320</X><Y>1123</Y></Location>
+<Label>longitude</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2435" ></BlockConnector></Plug>
+</Block>
+<Block id="2439" genus-name="argument" >
+<Location><X>320</X><Y>1095</Y></Location>
+<Label>latitude</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2435" ></BlockConnector></Plug>
+</Block>
+<Block id="2516" genus-name="TinyDB-GetValue" >
+<Location><X>266</X><Y>912</Y></Location>
+<Label>TinyDB.GetValue</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2490" ></BlockConnector></Plug>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2518" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2518" genus-name="text" >
+<Location><X>436</X><Y>912</Y></Location>
+<Label>4</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2516" ></BlockConnector></Plug>
+</Block>
+<Block id="2510" genus-name="TinyDB-GetValue" >
+<Location><X>266</X><Y>804</Y></Location>
+<Label>TinyDB.GetValue</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2486" ></BlockConnector></Plug>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2512" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2512" genus-name="text" >
+<Location><X>436</X><Y>804</Y></Location>
+<Label>3</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2510" ></BlockConnector></Plug>
+</Block>
+<Block id="2498" genus-name="TinyDB-GetValue" >
+<Location><X>266</X><Y>189</Y></Location>
+<Label>TinyDB.GetValue</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2478" ></BlockConnector></Plug>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2500" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2500" genus-name="text" >
+<Location><X>436</X><Y>189</Y></Location>
+<Label>1</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2498" ></BlockConnector></Plug>
+</Block>
+<Block id="2490" genus-name="close-screen-with-value" >
+<Location><X>48</X><Y>909</Y></Location>
+<Label>close screen with value</Label>
+<BeforeBlockId>2585</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="result" position-type="single" con-block-id="2516" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2486" genus-name="close-screen-with-value" >
+<Location><X>48</X><Y>801</Y></Location>
+<Label>close screen with value</Label>
+<BeforeBlockId>2581</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="result" position-type="single" con-block-id="2510" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2478" genus-name="close-screen-with-value" >
+<Location><X>48</X><Y>186</Y></Location>
+<Label>close screen with value</Label>
+<BeforeBlockId>2573</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="result" position-type="single" con-block-id="2498" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2501" genus-name="text" >
+<Location><X>274</X><Y>56</Y></Location>
+<Label>2</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2499" ></BlockConnector></Plug>
+</Block>
+<BlockStub><StubParentName>LabelCurrentLocationData.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="2503" genus-name="componentGetter" >
+<Location><X>274</X><Y>84</Y></Location>
+<Label>LabelCurrentLocationData.Text</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2499" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+<Block id="2499" genus-name="TinyDB-StoreValue" >
+<Location><X>48</X><Y>53</Y></Location>
+<Label>TinyDB.StoreValue</Label>
+<BeforeBlockId>2459</BeforeBlockId>
+<Sockets num-sockets="2" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2501" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="valueToStore" position-type="single" con-block-id="2503" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2459" genus-name="Button-Click" >
+<Location><X>20</X><Y>20</Y></Location>
+<Label>ButtonWriteLocation2.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="2499" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2509" genus-name="text" >
+<Location><X>274</X><Y>297</Y></Location>
+<Label>3</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2507" ></BlockConnector></Plug>
+</Block>
+<BlockStub><StubParentName>LabelCurrentLocationData.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="2511" genus-name="componentGetter" >
+<Location><X>274</X><Y>325</Y></Location>
+<Label>LabelCurrentLocationData.Text</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2507" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+<Block id="2507" genus-name="TinyDB-StoreValue" >
+<Location><X>48</X><Y>294</Y></Location>
+<Label>TinyDB.StoreValue</Label>
+<BeforeBlockId>2463</BeforeBlockId>
+<Sockets num-sockets="2" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2509" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="valueToStore" position-type="single" con-block-id="2511" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2463" genus-name="Button-Click" >
+<Location><X>20</X><Y>261</Y></Location>
+<Label>ButtonWriteLocation3.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="2507" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2573" genus-name="Button-Click" >
+<Location><X>20</X><Y>153</Y></Location>
+<Label>ButtonLoadLocation1.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="2478" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2577" genus-name="Button-Click" >
+<Location><X>20</X><Y>394</Y></Location>
+<Label>ButtonLoadLocation2.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="2482" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2581" genus-name="Button-Click" >
+<Location><X>20</X><Y>768</Y></Location>
+<Label>ButtonLoadLocation3.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="2486" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2525" genus-name="text" >
+<Location><X>274</X><Y>538</Y></Location>
+<Label>5</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2523" ></BlockConnector></Plug>
+</Block>
+<BlockStub><StubParentName>LabelCurrentLocationData.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="2527" genus-name="componentGetter" >
+<Location><X>274</X><Y>566</Y></Location>
+<Label>LabelCurrentLocationData.Text</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2523" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+<Block id="2523" genus-name="TinyDB-StoreValue" >
+<Location><X>48</X><Y>535</Y></Location>
+<Label>TinyDB.StoreValue</Label>
+<BeforeBlockId>2471</BeforeBlockId>
+<Sockets num-sockets="2" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2525" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="valueToStore" position-type="single" con-block-id="2527" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2471" genus-name="Button-Click" >
+<Location><X>20</X><Y>502</Y></Location>
+<Label>ButtonWriteLocation5.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="2523" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2477" genus-name="text" >
+<Location><X>1110</X><Y>56</Y></Location>
+<Label>1</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2475" ></BlockConnector></Plug>
+</Block>
+<BlockStub><StubParentName>LabelCurrentLocationData.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="2495" genus-name="componentGetter" >
+<Location><X>1110</X><Y>84</Y></Location>
+<Label>LabelCurrentLocationData.Text</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2475" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+<Block id="2475" genus-name="TinyDB-StoreValue" >
+<Location><X>884</X><Y>53</Y></Location>
+<Label>TinyDB.StoreValue</Label>
+<BeforeBlockId>2455</BeforeBlockId>
+<Sockets num-sockets="2" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="tag" position-type="single" con-block-id="2477" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="valueToStore" position-type="single" con-block-id="2495" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2455" genus-name="Button-Click" >
+<Location><X>856</X><Y>20</Y></Location>
+<Label>ButtonWriteLocation1.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="2475" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="2585" genus-name="Button-Click" >
+<Location><X>20</X><Y>876</Y></Location>
+<Label>ButtonLoadLocation4.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="2490" ></BlockConnector>
+</Sockets>
+</Block>
+<BlockStub><StubParentName>LocationSensor.CurrentAddress</StubParentName><StubParentGenus>read-only-property</StubParentGenus><Block id="2453" genus-name="componentGetter" >
+<Location><X>319</X><Y>1187</Y></Location>
+<Label>LocationSensor.CurrentAddress</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="2451" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+</PageBlocks>
+</Page>
+
+</Pages><YoungAndroidMaps><YoungAndroidUuidMap>
+<YoungAndroidUuidEntry uuid="2059628958" component-id="HorizontalArrangement2" component-genus="HorizontalArrangement" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="676795744" component-id="LabelCurrentLocationData" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-2145252786" component-id="ButtonLoadLocation1" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="1842798547" component-id="Label1" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="1847137834" component-id="HorizontalArrangement3" component-genus="HorizontalArrangement" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-299030294" component-id="ButtonFind" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-1193396264" component-id="TableArrangement" component-genus="TableArrangement" component-version="1" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="49927771" component-id="ButtonWriteLocation1" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="827697104" component-id="LabelLocation4" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-1877290871" component-id="LocationSensor" component-genus="LocationSensor" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="839183150" component-id="LabelCurrentLocation" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-1599928343" component-id="LabelLocation3Data" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-1939848672" component-id="ButtonWriteLocation2" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="529783352" component-id="LabelFindThe" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-1710273115" component-id="LabelLocation1Data" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-2072153781" component-id="ButtonLoadLocation4" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-661484897" component-id="TextBoxPhoneNumber" component-genus="TextBox" component-version="4" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-349545989" component-id="Label2" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="552437953" component-id="Texting" component-genus="Texting" component-version="3" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="1559116040" component-id="LabelLocation5" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-1575042667" component-id="LabelLocation2Data" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="17965562" component-id="LabelLocation2" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-946706430" component-id="ButtonWriteLocation4" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="1001948839" component-id="HorizontalArrangement" component-genus="HorizontalArrangement" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="1350055306" component-id="LabelLocation1" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="30924557" component-id="LabelLocation4Data" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-456750119" component-id="ButtonWriteLocation3" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-205708565" component-id="ButtonLoadLocation5" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="28622399" component-id="ButtonSendText" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="0" component-id="ScreenLocationEditor" component-genus="Form" component-version="0" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-1590826702" component-id="ButtonLoadLocation2" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-96004766" component-id="LabelLocation5Data" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-703223253" component-id="TinyDB" component-genus="TinyDB" component-version="1" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-394064287" component-id="LabelLocation3" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="105211491" component-id="TextBoxNearestX" component-genus="TextBox" component-version="4" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="399711743" component-id="ButtonBack" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="1449505978" component-id="LabelToMe" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="1450882403" component-id="ButtonWriteLocation5" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="295711756" component-id="ButtonLoadLocation3" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+</YoungAndroidUuidMap>
+</YoungAndroidMaps>
+</YACodeBlocks>

@@ -1,0 +1,4 @@
+#|
+$JSON
+{"YaVersion":"75","Source":"Form","Properties":{"$Name":"ScreenHelp","$Type":"Form","$Version":"10","Uuid":"0","Title":"ScreenHelp","$Components":[{"$Name":"Label1","$Type":"Label","$Version":"2","Uuid":"1748601851","FontBold":"True","Text":"What does \"overwrite\" mean?"},{"$Name":"Label2","$Type":"Label","$Version":"2","Uuid":"-702709751","Text":"The \"overwrite\" button is used to erase the previous location from the database and replace it with a new one.  It saves where you are to whatever location button you pressed.","Width":"315","Height":"60"},{"$Name":"Label3","$Type":"Label","$Version":"2","Uuid":"-1097013843","FontBold":"True","Text":"What does \"Select Location\" Mean?"},{"$Name":"Label4","$Type":"Label","$Version":"2","Uuid":"-1362208907","Text":"It loads the location you see on the left.","Width":"315"},{"$Name":"ButtonBack","$Type":"Button","$Version":"5","Uuid":"492242322","Text":"Take me home"}]}}
+|#

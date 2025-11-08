@@ -1,0 +1,202 @@
+<!DOCTYPE YACodeBlocks SYSTEM "support/save_format.dtd">
+<YACodeBlocks ya-version="75" lang-version="17">
+<Pages><Page page-name=" " page-color="237 245 211" page-width="1920" page-height="1600" page-drawer="My Definitions" >
+<PageBlocks>
+<Block id="1466" genus-name="text" >
+<Location><X>409</X><Y>334</Y></Location>
+<Label>ScreenHelp</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="1464" ></BlockConnector></Plug>
+</Block>
+<Block id="1464" genus-name="open-another-screen" >
+<Location><X>173</X><Y>331</Y></Location>
+<Label>open another screen</Label>
+<BeforeBlockId>1460</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="screenName" position-type="single" con-block-id="1466" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="1460" genus-name="Button-Click" >
+<Location><X>145</X><Y>298</Y></Location>
+<Label>ButtonHelp.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="1464" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="1340" genus-name="Screen-OtherScreenClosed" >
+<Location><X>671</X><Y>530</Y></Location>
+<Label>Screen1.OtherScreenClosed</Label>
+<Sockets num-sockets="3" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="otherScreenName" position-type="single" con-block-id="1344" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="result" position-type="single" con-block-id="1346" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="1353" ></BlockConnector>
+</Sockets>
+</Block>
+<BlockStub><StubParentName>LabelSelectedLocationData.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="1353" genus-name="componentSetter" >
+<Location><X>775</X><Y>594</Y></Location>
+<Label>LabelSelectedLocationData.Text</Label>
+<BeforeBlockId>1340</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="to" position-type="single" con-block-id="1355" ></BlockConnector>
+</Sockets>
+</Block>
+</BlockStub>
+<BlockStub><StubParentName>result</StubParentName><StubParentGenus>argument</StubParentGenus><Block id="1355" genus-name="getter" >
+<Location><X>1019</X><Y>597</Y></Location>
+<Label>result</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="1353" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+<Block id="1346" genus-name="argument" >
+<Location><X>985</X><Y>561</Y></Location>
+<Label>result</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="1340" ></BlockConnector></Plug>
+</Block>
+<Block id="1344" genus-name="argument" >
+<Location><X>985</X><Y>533</Y></Location>
+<Label>otherScreenName</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="1340" ></BlockConnector></Plug>
+</Block>
+<Block id="1350" genus-name="Button-Click" >
+<Location><X>768</X><Y>407</Y></Location>
+<Label>ButtonEditLocations.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="1348" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="1348" genus-name="open-another-screen" >
+<Location><X>796</X><Y>440</Y></Location>
+<Label>open another screen</Label>
+<BeforeBlockId>1350</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="screenName" position-type="single" con-block-id="1338" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="1338" genus-name="text" >
+<Location><X>1032</X><Y>443</Y></Location>
+<Label>ScreenLocationEditor</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="1348" ></BlockConnector></Plug>
+</Block>
+<Block id="773" genus-name="argument" >
+<Location><X>450</X><Y>125</Y></Location>
+<Label>latitude</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="769" ></BlockConnector></Plug>
+</Block>
+<Block id="775" genus-name="argument" >
+<Location><X>450</X><Y>153</Y></Location>
+<Label>longitude</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="769" ></BlockConnector></Plug>
+</Block>
+<Block id="777" genus-name="argument" >
+<Location><X>450</X><Y>181</Y></Location>
+<Label>altitude</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="769" ></BlockConnector></Plug>
+</Block>
+<BlockStub><StubParentName>LocationSensor.CurrentAddress</StubParentName><StubParentGenus>read-only-property</StubParentGenus><Block id="785" genus-name="componentGetter" >
+<Location><X>449</X><Y>217</Y></Location>
+<Label>LocationSensor.CurrentAddress</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="767" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+<BlockStub><StubParentName>LabelCurrentLocationData.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="767" genus-name="componentSetter" >
+<Location><X>211</X><Y>214</Y></Location>
+<Label>LabelCurrentLocationData.Text</Label>
+<BeforeBlockId>769</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="to" position-type="single" con-block-id="785" ></BlockConnector>
+</Sockets>
+</Block>
+</BlockStub>
+<Block id="769" genus-name="LocationSensor-LocationChanged" >
+<Location><X>150</X><Y>122</Y></Location>
+<Label>LocationSensor.LocationChanged</Label>
+<Sockets num-sockets="4" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="latitude" position-type="single" con-block-id="773" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="longitude" position-type="single" con-block-id="775" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="altitude" position-type="single" con-block-id="777" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="767" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="1363" genus-name="text" >
+<Location><X>454</X><Y>747</Y></Location>
+<Label>https:\/\/maps.google.com\/maps?q=</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="1367" ></BlockConnector></Plug>
+</Block>
+<BlockStub><StubParentName>LabelCurrentLocationData.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="1381" genus-name="componentGetter" >
+<Location><X>764</X><Y>747</Y></Location>
+<Label>LabelCurrentLocationData.Text</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="1367" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+<Block id="1367" genus-name="string-append" >
+<Location><X>444</X><Y>740</Y></Location>
+<Label>join</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="1375" ></BlockConnector></Plug>
+<Sockets num-sockets="2" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="" position-type="bottom" con-block-id="1363" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="" position-type="bottom" con-block-id="1381" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="1379" genus-name="text" >
+<Location><X>1036</X><Y>748</Y></Location>
+<Label>+to+</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="1375" ></BlockConnector></Plug>
+</Block>
+<Block id="1375" genus-name="string-append" >
+<Location><X>434</X><Y>733</Y></Location>
+<Label>join</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="1377" ></BlockConnector></Plug>
+<Sockets num-sockets="2" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="" position-type="bottom" con-block-id="1367" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="" position-type="bottom" con-block-id="1379" ></BlockConnector>
+</Sockets>
+</Block>
+<BlockStub><StubParentName>LabelSelectedLocationData.Text</StubParentName><StubParentGenus>read-write-property</StubParentGenus><Block id="1373" genus-name="componentGetter" >
+<Location><X>1186</X><Y>749</Y></Location>
+<Label>LabelSelectedLocationData.Text</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="1377" ></BlockConnector></Plug>
+</Block>
+</BlockStub>
+<Block id="1377" genus-name="string-append" >
+<Location><X>424</X><Y>726</Y></Location>
+<Label>join</Label>
+<Plug><BlockConnector connector-kind="plug" connector-type="poly" init-type="poly" label="" position-type="single" con-block-id="1365" ></BlockConnector></Plug>
+<Sockets num-sockets="2" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="" position-type="bottom" con-block-id="1375" ></BlockConnector>
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="" position-type="bottom" con-block-id="1373" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="1365" genus-name="WebViewer-GoToUrl" >
+<Location><X>240</X><Y>723</Y></Location>
+<Label>WebViewer.GoToUrl</Label>
+<BeforeBlockId>1357</BeforeBlockId>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="poly" init-type="poly" label="url" position-type="single" con-block-id="1377" ></BlockConnector>
+</Sockets>
+</Block>
+<Block id="1357" genus-name="Button-Click" >
+<Location><X>212</X><Y>690</Y></Location>
+<Label>ButtonViewDirections.Click</Label>
+<Sockets num-sockets="1" >
+<BlockConnector connector-kind="socket" connector-type="cmd" init-type="cmd" label="do" is-indented="yes" position-type="single" con-block-id="1365" ></BlockConnector>
+</Sockets>
+</Block>
+</PageBlocks>
+</Page>
+
+</Pages><YoungAndroidMaps><YoungAndroidUuidMap>
+<YoungAndroidUuidEntry uuid="-944985926" component-id="HorizontalArrangement2" component-genus="HorizontalArrangement" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="146515984" component-id="WebViewer" component-genus="WebViewer" component-version="3" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-2069787854" component-id="LocationSensor" component-genus="LocationSensor" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="1469715279" component-id="LabelSelectedLocation" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="2078080087" component-id="LabelCurrentLocationData" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="1169835400" component-id="ButtonEditLocations" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="1628222108" component-id="LabelSelectedLocationData" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="0" component-id="Screen1" component-genus="Form" component-version="0" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-139325896" component-id="LabelCurrentLocation" component-genus="Label" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="1981003091" component-id="HorizontalArrangement" component-genus="HorizontalArrangement" component-version="2" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-233781172" component-id="TableArrangement" component-genus="TableArrangement" component-version="1" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-224409929" component-id="ButtonHelp" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+<YoungAndroidUuidEntry uuid="-1678316163" component-id="ButtonViewDirections" component-genus="Button" component-version="5" ></YoungAndroidUuidEntry>
+</YoungAndroidUuidMap>
+</YoungAndroidMaps>
+</YACodeBlocks>
